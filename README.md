@@ -2,11 +2,9 @@
 
 ## GitHub Actions + SonarCloud
 
-[![K6 Performance Testing](https://github.com/ugioni/k6-performance-testing/actions/workflows/node.js.yml/badge.svg)](https://github.com/ugioni/k6-performance-testing/actions/workflows/node.js.yml)
+[![K6 Performance Testing](https://github.com/thiagolarangeiras/prova04-k6-thiagolarangeira/actions/workflows/node.js.yml/badge.svg)](https://github.com/thiagolarangeiras/prova04-k6-thiagolarangeira/actions/workflows/node.js.yml)
 
 </br>
-
-[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=ugioni_playwright-e2e&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=ugioni_playwright-e2e)
 
 ## Getting Started
 
@@ -18,3 +16,7 @@ In order to execute this project you must follow the steps below:
 1. Run `npm run ci` to execute the entire test suite
 
 All execution reports can be found in `src/output`.
+
+# API usada
+
+[Fake Store API](https://fakeapi.platzi.com/en)
